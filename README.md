@@ -2,10 +2,6 @@
 
 ## Project Overview
 
-**Project Title:** Retail Sales Analysis  
-**Level:** Beginner  
-**Database:** Project1
-
 This project demonstrates SQL skills and techniques used by data analysts to explore, clean, and analyze retail sales data. The project involves creating a database, cleaning the dataset, performing exploratory data analysis (EDA), and solving business questions using SQL queries.
 This project is designed for beginners who want to build a strong foundation in SQL and understand how data is analyzed in real-world retail businesses.
 
